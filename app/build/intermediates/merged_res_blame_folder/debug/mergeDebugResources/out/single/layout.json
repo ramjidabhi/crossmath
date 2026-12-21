@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/dialog_level_passed.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_level_passed.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_home.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_puzzle.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_puzzle.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_settings.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_stats.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/dialog_topic_guide.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_topic_guide.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_shop.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_shop.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/dialog_hint_page.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_hint_page.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-mergeDebugResources-19:/layout/activity_worlds.xml",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_worlds.xml"
+    }
+]

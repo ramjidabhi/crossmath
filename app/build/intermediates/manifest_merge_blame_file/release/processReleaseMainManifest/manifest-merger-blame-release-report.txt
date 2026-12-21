@@ -1,0 +1,141 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.crossmath.brain.puzzle"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->D:\crossmath\app\src\main\AndroidManifest.xml:4:5-77
+11-->D:\crossmath\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+12-->D:\crossmath\app\src\main\AndroidManifest.xml:5:5-81
+12-->D:\crossmath\app\src\main\AndroidManifest.xml:5:22-78
+13
+14    <permission
+14-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:22:5-24:47
+15        android:name="com.crossmath.brain.puzzle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.crossmath.brain.puzzle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->D:\crossmath\app\src\main\AndroidManifest.xml:7:5-57:19
+21        android:name="com.glyphgrid.GlyphGridApp"
+21-->D:\crossmath\app\src\main\AndroidManifest.xml:8:9-37
+22        android:allowBackup="true"
+22-->D:\crossmath\app\src\main\AndroidManifest.xml:9:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.10.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\39b537625b2757910fadce265ea9a894\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->D:\crossmath\app\src\main\AndroidManifest.xml:10:9-43
+26        android:label="@string/app_name"
+26-->D:\crossmath\app\src\main\AndroidManifest.xml:11:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->D:\crossmath\app\src\main\AndroidManifest.xml:12:9-54
+28        android:supportsRtl="true"
+28-->D:\crossmath\app\src\main\AndroidManifest.xml:13:9-35
+29        android:theme="@style/Theme.GlyphGrid" >
+29-->D:\crossmath\app\src\main\AndroidManifest.xml:14:9-47
+30        <activity
+30-->D:\crossmath\app\src\main\AndroidManifest.xml:16:9-23:20
+31            android:name="com.glyphgrid.ui.HomeActivity"
+31-->D:\crossmath\app\src\main\AndroidManifest.xml:17:13-44
+32            android:exported="true" >
+32-->D:\crossmath\app\src\main\AndroidManifest.xml:18:13-36
+33            <intent-filter>
+33-->D:\crossmath\app\src\main\AndroidManifest.xml:19:13-22:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->D:\crossmath\app\src\main\AndroidManifest.xml:20:17-69
+34-->D:\crossmath\app\src\main\AndroidManifest.xml:20:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->D:\crossmath\app\src\main\AndroidManifest.xml:21:17-77
+36-->D:\crossmath\app\src\main\AndroidManifest.xml:21:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->D:\crossmath\app\src\main\AndroidManifest.xml:25:9-27:40
+40            android:name="com.glyphgrid.ui.WorldsActivity"
+40-->D:\crossmath\app\src\main\AndroidManifest.xml:26:13-46
+41            android:exported="false" />
+41-->D:\crossmath\app\src\main\AndroidManifest.xml:27:13-37
+42        <activity
+42-->D:\crossmath\app\src\main\AndroidManifest.xml:29:9-32:58
+43            android:name="com.glyphgrid.ui.PuzzleActivity"
+43-->D:\crossmath\app\src\main\AndroidManifest.xml:30:13-46
+44            android:exported="false"
+44-->D:\crossmath\app\src\main\AndroidManifest.xml:31:13-37
+45            android:windowSoftInputMode="adjustResize" />
+45-->D:\crossmath\app\src\main\AndroidManifest.xml:32:13-55
+46        <activity
+46-->D:\crossmath\app\src\main\AndroidManifest.xml:34:9-36:40
+47            android:name="com.glyphgrid.ui.StatsCalendarActivity"
+47-->D:\crossmath\app\src\main\AndroidManifest.xml:35:13-53
+48            android:exported="false" />
+48-->D:\crossmath\app\src\main\AndroidManifest.xml:36:13-37
+49        <activity
+49-->D:\crossmath\app\src\main\AndroidManifest.xml:38:9-40:40
+50            android:name="com.glyphgrid.ui.SettingsActivity"
+50-->D:\crossmath\app\src\main\AndroidManifest.xml:39:13-48
+51            android:exported="false" />
+51-->D:\crossmath\app\src\main\AndroidManifest.xml:40:13-37
+52        <activity
+52-->D:\crossmath\app\src\main\AndroidManifest.xml:42:9-44:40
+53            android:name="com.glyphgrid.ui.ShopActivity"
+53-->D:\crossmath\app\src\main\AndroidManifest.xml:43:13-44
+54            android:exported="false" />
+54-->D:\crossmath\app\src\main\AndroidManifest.xml:44:13-37
+55
+56        <receiver
+56-->D:\crossmath\app\src\main\AndroidManifest.xml:46:9-48:40
+57            android:name="com.glyphgrid.hooks.DailyReminderReceiver"
+57-->D:\crossmath\app\src\main\AndroidManifest.xml:47:13-56
+58            android:exported="false" />
+58-->D:\crossmath\app\src\main\AndroidManifest.xml:48:13-37
+59        <receiver
+59-->D:\crossmath\app\src\main\AndroidManifest.xml:50:9-56:20
+60            android:name="com.glyphgrid.hooks.DailyReminderBootReceiver"
+60-->D:\crossmath\app\src\main\AndroidManifest.xml:51:13-60
+61            android:exported="false" >
+61-->D:\crossmath\app\src\main\AndroidManifest.xml:52:13-37
+62            <intent-filter>
+62-->D:\crossmath\app\src\main\AndroidManifest.xml:53:13-55:29
+63                <action android:name="android.intent.action.BOOT_COMPLETED" />
+63-->D:\crossmath\app\src\main\AndroidManifest.xml:54:17-79
+63-->D:\crossmath\app\src\main\AndroidManifest.xml:54:25-76
+64            </intent-filter>
+65        </receiver>
+66
+67        <provider
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+68            android:name="androidx.startup.InitializationProvider"
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+69            android:authorities="com.crossmath.brain.puzzle.androidx-startup"
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+70            android:exported="false" >
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+71            <meta-data
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+73                android:value="androidx.startup" />
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\15612\.gradle\caches\8.11.1\transforms\4182f43019e8dbdf28cc216339a09760\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\17e0554d8c777024505c610a8b91ac00\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+75                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+75-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\17e0554d8c777024505c610a8b91ac00\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+76                android:value="androidx.startup" />
+76-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\15612\.gradle\caches\8.11.1\transforms\17e0554d8c777024505c610a8b91ac00\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+77        </provider>
+78    </application>
+79
+80</manifest>

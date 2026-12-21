@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CrossMath: ગણિત કોયડા</string>
+    <string name="app_tagline">પેટર્ન-આધારિત ગણિત કોયડાઓ</string>
+
+    <!-- Home -->
+    <string name="home_resume_cta">લેવલ %1$d ચાલુ રાખો</string>
+    <string name="home_start_cta">લેવલ 1 શરૂ કરો</string>
+    <string name="home_play_level_cta">▶  રમો • લેવલ %1$d</string>
+    <string name="home_world_locked_cta">🔒 વર્લ્ડ %1$d લૉક છે • વર્લ્ડ જુઓ</string>
+    <string name="home_hero_subtitle">%1$d વર્લ્ડ પૂર્ણ • %2$d ★</string>
+    <string name="home_chest_ready">ખજાનો તૈયાર છે! ખોલવા ટૅપ કરો</string>
+    <string name="dock_mastery">માસ્ટરી</string>
+    <string name="dock_blitz">3m બ્લિટ્ઝ</string>
+    <string name="dock_levels">લેવલ્સ</string>
+    <string name="dock_shop">શૉપ</string>
+    <string name="dock_missions">મિશન</string>
+    <string name="home_daily_title">દૈનિક કોયડો (Daily Quest)</string>
+    <string name="home_daily_ready">આજનો નવો કોયડો તૈયાર છે</string>
+    <string name="home_daily_done">આજે પૂર્ણ! કાલે ફરી આવો</string>
+    <string name="home_streak_format">%1$d-દિવસ સ્ટ્રીક • %2$d ફ્રીઝ</string>
+    <string name="home_sparks_format">%1$d સ્પાર્ક્સ</string>
+    <string name="home_modes_header">રમવાના મોડ્સ</string>
+    <string name="mode_campaign_title">કેમ્પેન વર્લ્ડ્સ (1,050+)</string>
+    <string name="mode_campaign_desc">10 થીમ વર્લ્ડ્સ — સરળથી માસ્ટર સુધી</string>
+    <string name="mode_endless_title">માસ્ટરી એન્ડલેસ રન</string>
+    <string name="mode_endless_desc">સબમિટ કરવા પર જ ભૂલો દેખાશે</string>
+    <string name="mode_zen_title">નબળા ટોપિકનો અભ્યાસ (Zen)</string>
+    <string name="mode_zen_desc">ટાઇમર વિના ખાસ ગણિત અભ્યાસ</string>
+    <string name="mode_rush_title">ક્વિક રશ (3 મિનિટ)</string>
+    <string name="mode_rush_desc">ઝડપી સ્કોર અટેક • બેસ્ટ: %1$d</string>
+    <string name="nav_stats">આંકડા અને કૅલેન્ડર</string>
+    <string name="nav_settings">સેટિંગ્સ</string>
+
+    <!-- Worlds -->
+    <string name="worlds_title">કેમ્પેન વર્લ્ડ્સ</string>
+    <string name="world_header_format">વર્લ્ડ %1$d: %2$s</string>
+    <string name="world_progress_format">%1$d/%2$d પૂર્ણ • %3$d ★</string>
+
+    <!-- Puzzle -->
+    <string name="puzzle_level_format">લેવલ %1$d</string>
+    <string name="puzzle_boss_badge">બૉસ</string>
+    <string name="puzzle_moves_format">ચાલ: %1$d</string>
+    <string name="puzzle_pemdas_cue">BODMAS / PEMDAS: + અને − પહેલાં × અને ÷ ઉકેલો</string>
+    <string name="puzzle_node_hint_tap">ક્લૂ નોડ (?) ભરવા ટૅપ કરો અથવા નીચેથી નંબર પસંદ કરો</string>
+    <string name="puzzle_node_waiting_feed">આ નોડ ખોલવા માટે ગ્રિડનો ↗ બૉક્સ પહેલાં ઉકેલો</string>
+    <string name="action_undo">પાછું (Undo)</string>
+    <string name="action_redo">ફરીથી (Redo)</string>
+    <string name="action_notes">નોટ્સ</string>
+    <string name="action_reset">રીસેટ</string>
+    <string name="action_hint">હિન્ટ</string>
+    <string name="action_submit">સબમિટ</string>
+    <string name="action_erase">ભૂંસો</string>
+    <string name="action_apply_node">સેટ ?</string>
+    <string name="tray_label">નંબર ટ્રે</string>
+    <string name="keypad_label">ક્લૂ નોડ ? ઇનપુટ</string>
+
+    <!-- Hints -->
+    <string name="hint_title_format">સ્માર્ટ હિન્ટ — %1$s</string>
+    <string name="hint_step1_label">સ્ટેપ 1: સરળ સંકેત (મફત)</string>
+    <string name="hint_step2_label">સ્ટેપ 2: નિયમ સમજો (1 સ્પાર્ક)</string>
+    <string name="hint_step3_label">સ્ટેપ 3: સંપૂર્ણ ઉકેલ (1 સ્પાર્ક)</string>
+    <string name="hint_unlock_step2">સ્ટેપ 2 જુઓ (1 સ્પાર્ક)</string>
+    <string name="hint_unlock_step3">સ્ટેપ 3 જુઓ (1 સ્પાર્ક)</string>
+    <string name="hint_apply_move">બોર્ડ પર ભરો</string>
+    <string name="hint_no_sparks">સ્પાર્ક્સ પૂરા થયા! દૈનિક મિશન અથવા લેવલથી મફત મેળવો.</string>
+    <string name="hint_watch_reward">+3 સ્પાર્ક્સ મેળવો</string>
+
+    <!-- Completion & Diagnostics -->
+    <string name="win_title">શાબાશ! કોયડો ઉકેલાયો</string>
+    <string name="win_boss_title">બૉસ લેવલ પૂર્ણ!</string>
+    <string name="win_stats_format">સમય: %1$s • ચાલ: %2$d • +%3$d XP</string>
+    <string name="win_sparks_earned">+%1$d સ્પાર્ક્સ મળ્યા!</string>
+    <string name="win_next_level">આગળનું લેવલ</string>
+    <string name="win_back_home">હોમ પર જાઓ</string>
+    <string name="endless_fail_title">સમીકરણ તપાસો</string>
+    <string name="endless_lives_format">બાકી તક: %1$d</string>
+    <string name="rush_time_over">સમય પૂર્ણ! સ્કોર: %1$d</string>
+
+    <!-- Shop & Stats -->
+    <string name="shop_title">શૉપ</string>
+    <string name="shop_free_diamonds">મફત ડાયમંડ્સ</string>
+    <string name="shop_watch_ad_sub">+5 💎 મેળવવા નાની જાહેરાત જુઓ</string>
+    <string name="shop_streak_freeze">સ્ટ્રીક ફ્રીઝ</string>
+    <string name="shop_themes">થીમ્સ</string>
+    <string name="stats_missions_title">આજના મિશન</string>
+    <string name="stats_title">આંકડા અને સ્ટ્રીક કૅલેન્ડર</string>
+    <string name="stats_rank_format">%1$s • %2$d XP</string>
+    <string name="stats_solved">ઉકેલ્યા</string>
+    <string name="stats_accuracy">ચોકસાઈ</string>
+    <string name="stats_fastest">સૌથી ઝડપી</string>
+    <string name="stats_avg_hints">સરેરાશ હિન્ટ</string>
+    <string name="stats_streak_current">હાલની સ્ટ્રીક</string>
+    <string name="stats_streak_best">શ્રેષ્ઠ સ્ટ્રીક</string>
+    <string name="stats_freezes">સ્ટ્રીક ફ્રીઝ</string>
+    <string name="stats_weak_spots_header">નબળા ટોપિકનો અભ્યાસ</string>
+    <string name="stats_weak_spots_empty">તમારા નબળા ટોપિક જાણવા વધુ કોયડા રમો.</string>
+    <string name="stats_practice_weak_btn">નબળા ટોપિકનો અભ્યાસ કરો</string>
+    <string name="stats_badges_header">માઇલસ્ટોન બૅજ</string>
+    <string name="stats_calendar_header">દૈનિક ક્વેસ્ટ કૅલેન્ડર</string>
+
+    <!-- Settings -->
+    <string name="settings_title">સેટિંગ્સ અને ભાષા</string>
+    <string name="setting_dark_mode">ડાર્ક મોડ</string>
+    <string name="setting_large_fonts">મોટા અક્ષરો (Large Text)</string>
+    <string name="setting_pemdas_bars">BODMAS / PEMDAS બાર બતાવો</string>
+    <string name="setting_div_symbol">ભાગાકાર ચિહ્ન (÷ / /)</string>
+    <string name="setting_div_format">ભાગાકાર ચિહ્ન: %1$s</string>
+    <string name="setting_language_en">Language: English (બદલવા માટે ટૅપ કરો)</string>
+    <string name="setting_language_hi">भाषा: हिन्दी (बदलने के लिए टैप करें)</string>
+    <string name="setting_language_gu">ભાષા: ગુજરાતી (બદલવા માટે ટૅપ કરો)</string>
+    <string name="notif_perm_settings_hint">દૈનિક એલર્ટ માટે ફોનના Settings માં Notification ચાલુ કરો.</string>
+    <string name="setting_sound">ટચ સાઉન્ડ</string>
+    <string name="setting_sound_short">સાઉન્ડ</string>
+    <string name="setting_haptics">વાઇબ્રેશન</string>
+    <string name="setting_haptics_short">વાઇબ્રેશન</string>
+    <string name="setting_daily_alert">દૈનિક એલર્ટ</string>
+    <string name="setting_color_accent">રંગ થીમ</string>
+    <string name="setting_offline_badge">100% ઓફલાઇન • કોઈ ટ્રેકિંગ નહીં</string>
+    <string name="setting_accent_header">રંગ થીમ</string>
+    <string name="setting_reminder">દૈનિક અભ્યાસ રિમાઇન્ડર</string>
+    <string name="setting_privacy_title">100% ઓફલાઇન અને સુરક્ષિત</string>
+    <string name="setting_privacy_body">GlyphGrid સંપૂર્ણપણે ઓફલાઇન ચાલે છે. બધા 1,050+ કોયડાઓ અને આંકડા તમારા ફોનમાં સુરક્ષિત રહે છે.</string>
+
+    <!-- How To Play, Pause & Share -->
+    <string name="action_help">?</string>
+    <string name="action_pause">રોકો</string>
+    <string name="action_share">શેર કરો</string>
+    <string name="howto_title">GlyphGrid કેવી રીતે રમવું</string>
+    <string name="howto_body">1. ક્લૂ નોડ્સ: ડાબી બાજુના 2 ઉદાહરણ જોઈ નિયમ સમજો અને જમણી બાજુ ? ભરો.\n\n2. વાયર લિંક (◈): ક્લૂ નોડનો જવાબ સીધો નીચે ગ્રિડના ◈ બૉક્સમાં જાય છે.\n\n3. બંને બાજુ લિંક (↗): કેટલાક નોડ્સ ગ્રિડના ↗ બૉક્સની રાહ જુએ છે — પહેલાં તે બૉક્સ ઉકેલો.\n\n4. BODMAS / PEMDAS નિયમ: + અને − પહેલાં × અને ÷ ઉકેલો.\n\nટિપ: નંબર ટ્રેમાં પાછો મોકલવા બૉક્સ પર ફરી ટૅપ કરો.</string>
+    <string name="howto_got_it">સમજાઈ ગયું, રમો!</string>
+    <string name="pause_title">રમત રોકાયેલી છે</string>
+    <string name="pause_resume">ચાલુ રાખો</string>
+    <string name="pause_quit">સેવ કરી બહાર નીકળો</string>
+    <string name="reset_progress_title">બધો ડેટા રીસેટ કરવો?</string>
+    <string name="reset_progress_body">આનાથી બધા પૂર્ણ કરેલા લેવલ, સ્ટાર, XP અને કૅલેન્ડર ડેટા દૂર થશે. તમારી થીમ સેટિંગ સુરક્ષિત રહેશે.</string>
+    <string name="setting_reset_progress">પ્રગતિ રીસેટ કરો</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">દૈનિક કોયડા રિમાઇન્ડર</string>
+    <string name="notif_channel_desc">તમારી સ્ટ્રીક જાળવી રાખવા દૈનિક સૂચના</string>
+    <string name="notif_daily_title">આજનો GlyphGrid કોયડો તૈયાર છે</string>
+    <string name="notif_daily_body">તમારી સ્ટ્રીક ચાલુ રાખવા આજનો ગણિત કોયડો ઉકેલો.</string>
+
+    <!-- Review -->
+    <string name="review_prompt_title">GlyphGrid ગમે છે?</string>
+    <string name="review_prompt_body">તમે 5 લેવલ પૂરા કર્યા! શું તમે Play Store પર અમને રેટિંગ આપશો?</string>
+    <string name="review_prompt_yes">અત્યારે રેટ કરો</string>
+    <string name="review_prompt_later">પછી</string>
+</resources>

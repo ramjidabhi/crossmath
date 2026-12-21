@@ -1,0 +1,2 @@
+-keep class com.glyphgrid.engine.** { *; }
+-keepattributes *Annotation*

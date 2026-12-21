@@ -1,0 +1,230 @@
+[
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_bell.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_btn_outline.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_btn_outline.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_shop.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_shop.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_badge_new.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_badge_new.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_gift_chest.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_gift_chest.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_dark_moon.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_dark_moon.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_palette.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_palette.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_glyph_mark.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_glyph_mark.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_font_size.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_font_size.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_dot_alert.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_dot_alert.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_world_crest.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_world_crest.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_cosmic_canvas.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_cosmic_canvas.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_bolt_blitz.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_bolt_blitz.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_haptics.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_haptics.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_pill.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_shop_prism.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_shop_prism.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_settings_gear.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_settings_gear.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_top_gift_box.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_top_gift_box.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_settings.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_daily_cosmic.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_daily_cosmic.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_reset.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_reset.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_infinity.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_infinity.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_worlds.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_worlds.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_missions_badge.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_missions_badge.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_dialog_level_passed.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_level_passed.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_dialog_hint_page.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_hint_page.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-anydpi-v24_ic_launcher_background.xml.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-anydpi-v24/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_top_icon_box.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_top_icon_box.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_calendar_daily.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_calendar_daily.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_card.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_chest_banner.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_chest_banner.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_home.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_pemdas.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_pemdas.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-ldpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_puzzle.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_puzzle.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_dialog_topic_guide.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/dialog_topic_guide.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_gold_cta.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_gold_cta.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_hero_gradient.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_hero_gradient.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_sound.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_sound.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_badge_free.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_badge_free.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_book_guide.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_book_guide.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_dock_tile.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_dock_tile.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/layout_activity_stats.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_shield_offline.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_shield_offline.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_daily_gradient.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_daily_gradient.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_bg_btn_hero.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/bg_btn_hero.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "com.glyphgrid.app-pngs-16:/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_divide_sym.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_divide_sym.xml"
+    },
+    {
+        "merged": "com.glyphgrid.app-debug-20:/drawable_ic_spark.xml.flat",
+        "source": "com.glyphgrid.app-main-22:/drawable/ic_spark.xml"
+    }
+]

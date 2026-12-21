@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Studio Daylight (Light Mode) -->
+    <color name="bg_canvas">#F3F6FC</color>
+    <color name="bg_home_top">#EEF2FF</color>
+    <color name="bg_home_mid">#F8FAFC</color>
+    <color name="bg_home_bot">#E8EEF9</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_alt">#E8EEF8</color>
+    <color name="dock_surface">#FFFFFF</color>
+    <color name="dock_surface_pressed">#E2E8F0</color>
+    <color name="dock_border">#CBD5E1</color>
+    <color name="daily_start">#4338CA</color>
+    <color name="daily_mid">#3B82F6</color>
+    <color name="daily_end">#0EA5E9</color>
+    <color name="daily_border">#60A5FA</color>
+    <color name="home_title_gold">#3730A3</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="border_subtle">#D5DFEE</color>
+    <color name="border_bevel">#C2CFE3</color>
+    <color name="accent_primary">#4F46E5</color>
+    <color name="accent_primary_dark">#3730A3</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="state_solved">#059669</color>
+    <color name="state_solved_bg">#DCFCE7</color>
+    <color name="state_error">#DC2626</color>
+    <color name="state_error_bg">#FEE2E2</color>
+    <color name="conduit_glow">#0284C7</color>
+    <color name="conduit_bg">#E0F2FE</color>
+    <color name="on_accent">#FFFFFF</color>
+</resources>

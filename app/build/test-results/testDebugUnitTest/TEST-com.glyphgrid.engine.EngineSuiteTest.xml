@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.glyphgrid.engine.EngineSuiteTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-21T15:41:54" hostname="DOCTOR" time="0.612">
+  <properties/>
+  <testcase name="reviewPromptRespectsPositiveMilestonesOnly" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.002"/>
+  <testcase name="all1050AssetLevelsParseSolveAndSupport3StepHintsInKotlin" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.35"/>
+  <testcase name="undoRedoNotesSerializationAndEndlessModeWork" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.086"/>
+  <testcase name="all1050AssetLevelsPassEndToEndUsingOnlyProgressiveHints" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.169"/>
+  <testcase name="streakCalculatorHandlesTimezonesAndFreezesAcrossBoundaries" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.002"/>
+  <testcase name="pemdasPrecedenceIsStrictAndExact" classname="com.glyphgrid.engine.EngineSuiteTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
